@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Website Cá Nhân - Quốc Anh</title>
+    <link rel="stylesheet" href="mau.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <img src="245cf47f-cfbe-4aa9-a055-a231643d43e4.png" alt="Logo cá nhân" class="logo">
+        <h1>QUỐC ANH</h1>
+        <p>Website cá nhân | Học tập | Sáng tạo</p>
+    </header>
+
+    <!-- MENU -->
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#project">Dự án</a>
+        <a href="#contact">Liên hệ</a>
+    </nav>
+
+    <!-- NỘI DUNG -->
+    <main>
+
+        <!-- TRANG CHỦ -->
+        <section id="home">
+            <h2>🏠 Trang chủ</h2>
+            <p>
+                Chào mừng bạn đến với website cá nhân của mình.  
+                Đây là nơi mình chia sẻ về học tập, các dự án sáng tạo và hành trình phát triển bản thân.
+            </p>
+        </section>
+
+        <!-- GIỚI THIỆU -->
+        <section id="about">
+            <h2>👋 Giới thiệu</h2>
+
+            <!-- HÌNH ẢNH GIỚI THIỆU -->
+            <img src="lap-trinh-may-tinh-la-gi-1.jpg" alt="Ảnh giới thiệu" class="content-img">
+
+            <p>
+                Xin chào! Mình là <strong>Quốc Anh</strong>, hiện là học sinh THPT.  
+                Mình yêu thích công nghệ, lập trình, thiết kế website và các dự án sáng tạo.
+            </p>
+            <p>
+                Website này được tạo ra nhằm rèn luyện kỹ năng, lưu giữ sản phẩm học tập
+                và chia sẻ những điều tích cực đến mọi người.
+            </p>
+        </section>
+
+        <!-- DỰ ÁN -->
+        <section id="project">
+            <h2>📌 Dự án</h2>
+
+            <!-- HÌNH ẢNH DỰ ÁN -->
+            <img src="ky-nang-hoc-tap-la-gi-1.jpg" alt="Hình ảnh dự án" class="content-img">
+
+            <ul>
+                <li>🌱 Góc động lực – chia sẻ suy nghĩ tích cực</li>
+                
+<p>
+Học tập là một hành trình dài và đôi khi không tránh khỏi
+những lúc mệt mỏi, áp lực. Góc động lực được tạo ra nhằm
+chia sẻ những suy nghĩ tích cực, giúp bản thân và mọi người
+có thêm niềm tin trong quá trình học tập.
+</p>
+
+<ul>
+    <li>📌 Đừng để những kiến thức hiện có khiến ta ngừng học hỏi.</li>
+    <li>📌 Học phải đi đôi với hành để kiến thức được ghi nhớ lâu hơn.</li>
+    <li>📌 Đừng ngại đặt câu hỏi – xấu hổ một phút nhưng hiểu biết cả đời.</li>
+    <li>📌 Mỗi ngày cố gắng một chút sẽ tạo nên sự thay đổi lớn.</li>
+</ul>
+
+                <li>💻 Website học tập và báo tường điện tử</li>
+                <p>
+Trong quá trình học tập, mình đã tự thiết kế một số website
+phục vụ cho học tập và các bài tập môn Tin học như:
+báo tường điện tử, trang giới thiệu cá nhân và trang chia sẻ kiến thức.
+</p>
+
+<p>
+Thông qua việc làm website, mình rèn luyện được kỹ năng
+tìm hiểu công nghệ, tư duy logic và tính cẩn thận trong học tập.
+</p>
+
+                <li>🎬 Góc lịch sử – tìm hiểu và trình bày kiến thức</li>
+
+<p>
+Đây là nơi mình tìm hiểu và trình bày các nội dung lịch sử
+thông qua hình ảnh, bài viết hoặc video ngắn.
+</p>
+
+<p>
+Việc học lịch sử không chỉ giúp hiểu về quá khứ
+mà còn rèn luyện khả năng ghi nhớ, trình bày và tư duy phản biện.
+</p>
+
+            </ul>
+        </section>
+
+        <!-- LIÊN HỆ -->
+        <section id="contact">
+            <h2>📞 Liên hệ</h2>
+            <p>
+                Cảm ơn bạn đã ghé thăm website của mình ❤️  
+                Nếu cần trao đổi hoặc góp ý, bạn có thể liên hệ qua:
+            </p>
+            <p>
+                📧 Email: (lexuanquocanh5@gmail.com)<br>
+                🌐 GitHub: (đang cập nhật)
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 – Website cá nhân của Quốc Anh
+    </footer>
+
+</body>
+</html>
